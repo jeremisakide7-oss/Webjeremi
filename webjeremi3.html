@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Jeremi Sakide | Konten Kreatif & Animasi</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(180deg,#061a2e,#0b3a66);
+  color:#eaf6ff;
+  overflow-x:hidden;
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:rgba(0,70,130,.45);
+  backdrop-filter:blur(12px);
+  padding:12px;
+  text-align:center;
+  z-index:10;
+}
+nav a{
+  color:#eaf6ff;
+  text-decoration:none;
+  margin:0 14px;
+  font-weight:600;
+  transition:.3s;
+}
+nav a:hover{
+  color:#00f0ff;
+  text-shadow:0 0 10px #00f0ff;
+}
+
+/* SECTION */
+section{
+  max-width:900px;
+  margin:auto;
+  padding:100px 20px 70px;
+  text-align:center;
+}
+
+/* HERO */
+.hero h1{
+  font-family:'Orbitron',sans-serif;
+  font-size:42px;
+  color:#00f0ff;
+  text-shadow:0 0 15px #00f0ff,0 0 30px #0077ff;
+}
+
+/* FOTO PROFIL */
+.profile{
+  width:70px;
+  height:70px;
+  border-radius:50%;
+  border:3px solid #00f0ff;
+  box-shadow:0 0 15px rgba(0,200,255,.9);
+}
+
+/* CHIBI */
+.chibi{
+  width:200px;
+  margin:30px auto;
+  animation:float 3s ease-in-out infinite;
+  filter:drop-shadow(0 0 25px rgba(0,200,255,.9));
+}
+
+/* CARD */
+.card{
+  background:rgba(255,255,255,.08);
+  border-radius:22px;
+  padding:28px;
+  margin:30px auto;
+  backdrop-filter:blur(14px);
+  box-shadow:0 0 25px rgba(0,150,255,.25);
+}
+
+/* VIDEO */
+iframe{
+  width:100%;
+  height:260px;
+  border:none;
+  border-radius:18px;
+}
+
+/* LINKS */
+.links a{
+  display:block;
+  margin:12px auto;
+  padding:14px;
+  max-width:320px;
+  background:linear-gradient(135deg,#00c6ff,#0072ff);
+  color:#fff;
+  text-decoration:none;
+  border-radius:14px;
+  font-weight:600;
+  box-shadow:0 0 18px rgba(0,180,255,.6);
+  transition:.3s;
+}
+.links a:hover{
+  transform:scale(1.06);
+  box-shadow:0 0 30px rgba(0,220,255,1);
+}
+
+/* FOOTER */
+footer{
+  padding:40px 20px;
+  opacity:.7;
+  font-size:14px;
+}
+
+/* ANIMASI */
+@keyframes float{
+  0%{transform:translateY(0)}
+  50%{transform:translateY(-12px)}
+  100%{transform:translateY(0)}
+}
+
+/* BINTANG */
+.star{
+  position:fixed;
+  width:2px;
+  height:2px;
+  background:white;
+  opacity:.6;
+  animation:blink 2s infinite alternate;
+}
+@keyframes blink{
+  from{opacity:.2}
+  to{opacity:1}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">Tentang</a>
+  <a href="#job">Job</a>
+  <a href="#video">Video</a>
+  <a href="#link">Link</a>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="hero">
+
+  <!-- FOTO + NAMA -->
+  <div style="display:flex;align-items:center;justify-content:center;gap:15px;flex-wrap:wrap;">
+    <img src="profil.png" alt="Foto Jeremi" class="profile">
+    <h1>Jeremi Sakide</h1>
+  </div>
+
+  <p style="margin-top:8px;font-size:18px;">Konten Kreatif & Animasi ✨⚡</p>
+
+  <!-- CHIBI -->
+  <img src="chibi.png" alt="Jeremi Chibi" class="chibi">
+
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="card">
+    <h2>Tentang Saya 😏</h2>
+    <p>
+      Halo! Aku Jeremi Sakide 😁  
+      Aku suka bikin konten kreatif dan animasi.
+      Website ini jadi tempat buat nunjukin karya,
+      video animasi, dan semua akun aku ⚡✨
+    </p>
+  </div>
+</section>
+
+<!-- JOB -->
+<section id="job">
+  <div class="card">
+    <h2>Job / Peran Saya ⭐</h2>
+    <p>
+      <br>
+      Animator • Content Creator • Video Editor • Creative Visual
+    </p>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section id="video">
+  <div class="card">
+    <h2>Video Animasi 🎬</h2>
+    <iframe src="https://www.youtube.com/embed/-e_VDW1rn54" allowfullscreen></iframe>
+  </div>
+</section>
+
+<!-- LINKS -->
+<section id="link">
+  <div class="card">
+    <h2>Temukan Aku 🔗</h2>
+    <div class="links">
+      <a href="https://youtube.com/@jeremi.xy13s?si=Q7LeDZiRqnI814jj" target="_blank">YouTube </a>
+      <a href="https://www.tiktok.com/@jeremi.xy13s?_r=1&_t=ZS-92GWLoy0YS2" target="_blank">TikTok </a>
+      <a href="https://whatsapp.com/channel/0029VbBiUD2J93wWhxyirM17" target="_blank">WhatsApp Channel </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Jeremi Sakide — Konten Kreatif & Animasi
+</footer>
+
+<script>
+for(let i=0;i<90;i++){
+  const s=document.createElement("div");
+  s.className="star";
+  s.style.left=Math.random()*100+"%";
+  s.style.top=Math.random()*100+"%";
+  s.style.animationDuration=(1+Math.random()*3)+"s";
+  document.body.appendChild(s);
+}
+</script>
+
+</body>
+</html>
